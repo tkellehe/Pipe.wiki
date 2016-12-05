@@ -29,7 +29,7 @@ dlroW olleH
 
 __Note__: There is a space at the end of the second program.
 
-The reason why the two scripts are different is because of the no-op space at the end of the program. When a token is at the end of the script it immediately moves what ever is in the pipe into stdout. So, the first program removes a character from the front then immediately prints it to the screen. While the other buffers up the letters. This means we have the tools to reverse a string:
+The reason why the two scripts are different is because of the NOP space at the end of the program. When a token is at the end of the script it immediately moves what ever is in the pipe into stdout. So, the first program removes a character from the front then immediately prints it to the screen. While the other buffers up the letters. This means we have the tools to reverse a string:
 
 [SNIPPET](https://tkellehe.github.io/Pipe/?input=Hello%20World&code=%2C%5B-%5D%7B%2B%7D.)
 ```
