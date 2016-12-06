@@ -13,19 +13,19 @@ The __Pipe__ can be viewed as a stack that each token can act on. But, what is r
 ```
 ,[-]
 ```
-__OUTPUT__
-```
-Hello World
-```
+> __OUTPUT__
+> ```
+> Hello World
+> ```
 
 [SNIPPET](https://tkellehe.github.io/Pipe/?input=Hello%20World&code=%2C%5B-%5D%5C)
 ```
 ,[-] 
 ```
-__OUTPUT__
-```
-dlroW olleH
-```
+> __OUTPUT__
+> ```
+> dlroW olleH
+> ```
 
 __Note__: There is a space at the end of the second program.
 
@@ -35,10 +35,10 @@ The reason why the two scripts are different is because of the __NOP__ space at 
 ```
 ,[-]{+}.
 ```
-__OUTPUT__
-```
-dlroW olleH
-```
+> __OUTPUT__
+> ```
+> dlroW olleH
+> ```
 
 Since _Pipe_ does not work without a __Pipe__, there must be at least one token within the start of the script for it to even execute. So, the smallest program and simplest program would be a __NOP__ like the space character.
 
@@ -46,7 +46,7 @@ Since _Pipe_ does not work without a __Pipe__, there must be at least one token 
 ```
  
 ```
-__OUTPUT__
-```
-dlroW olleH
-```
+> __OUTPUT__
+> ```
+> dlroW olleH
+> ```
